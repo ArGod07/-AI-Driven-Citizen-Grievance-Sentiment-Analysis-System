@@ -1,0 +1,201 @@
+complaint_id,text,department,sentiment,city,state,status,source,created_at
+1,Water supply has improved in our lane this week Please continue this service.,Water,positive,Pune,Maharashtra,Escalated,Synthetic311India,2026-03-02
+2,Leakage near the society gate was fixed quickly Please continue this service.,Water,positive,Mumbai,Maharashtra,In Progress,Synthetic311India,2026-03-03
+3,Water tanker arrived on time and service was good Thanks for the quick action.,Water,positive,Pune,Maharashtra,Open,Synthetic311India,2026-03-04
+4,Pipeline repair work was completed properly in our area Please continue this service.,Water,positive,Nashik,Maharashtra,Open,Synthetic311India,2026-03-05
+5,Drinking water quality is much better now in our locality Please continue this service.,Water,positive,Pune,Maharashtra,In Progress,Synthetic311India,2026-03-06
+6,Water supply has improved in our lane this week Thanks for the quick action.,Water,positive,Pune,Maharashtra,In Progress,Synthetic311India,2026-03-07
+7,Leakage near the society gate was fixed quickly Please continue this service.,Water,positive,Nashik,Maharashtra,Resolved,Synthetic311India,2026-03-08
+8,Water tanker arrived on time and service was good Please continue this service.,Water,positive,Nagpur,Maharashtra,In Progress,Synthetic311India,2026-03-09
+9,Please check the water meter reading for our building Please review this request.,Water,neutral,Nashik,Maharashtra,Escalated,Synthetic311India,2026-03-10
+10,Need update on scheduled water supply timing in this ward Kindly update the status.,Water,neutral,Mumbai,Maharashtra,Escalated,Synthetic311India,2026-03-11
+11,Request inspection of low water pressure in our colony Kindly update the status.,Water,neutral,Pune,Maharashtra,Resolved,Synthetic311India,2026-03-12
+12,Water valve maintenance notice was received but details are unclear Please review this request.,Water,neutral,Pune,Maharashtra,Escalated,Synthetic311India,2026-03-13
+13,Please confirm the tanker route for this area Kindly update the status.,Water,neutral,Nagpur,Maharashtra,Resolved,Synthetic311India,2026-03-14
+14,Please check the water meter reading for our building Please review this request.,Water,neutral,Pune,Maharashtra,Open,Synthetic311India,2026-03-15
+15,Need update on scheduled water supply timing in this ward Need clarification from the department.,Water,neutral,Nagpur,Maharashtra,Escalated,Synthetic311India,2026-03-16
+16,Request inspection of low water pressure in our colony Need clarification from the department.,Water,neutral,Mumbai,Maharashtra,Open,Synthetic311India,2026-03-17
+17,There is no water supply in our area since morning Many residents are complaining about this.,Water,negative,Pune,Maharashtra,In Progress,Synthetic311India,2026-03-18
+18,Low water pressure is affecting all homes in this colony Please resolve this soon.,Water,negative,Nagpur,Maharashtra,In Progress,Synthetic311India,2026-03-19
+19,Water leakage has been wasting water near the main road This issue is affecting daily life.,Water,negative,Pune,Maharashtra,Escalated,Synthetic311India,2026-03-20
+20,The public tap is not working for the last two days Many residents are complaining about this.,Water,negative,Nashik,Maharashtra,Escalated,Synthetic311India,2026-03-21
+21,Dirty water is coming from the pipeline in our society This issue is affecting daily life.,Water,negative,Mumbai,Maharashtra,Escalated,Synthetic311India,2026-03-22
+22,There is no water supply in our area since morning Many residents are complaining about this.,Water,negative,Mumbai,Maharashtra,Escalated,Synthetic311India,2026-03-23
+23,Low water pressure is affecting all homes in this colony Many residents are complaining about this.,Water,negative,Pune,Maharashtra,In Progress,Synthetic311India,2026-03-24
+24,Water leakage has been wasting water near the main road Please resolve this soon.,Water,negative,Mumbai,Maharashtra,Resolved,Synthetic311India,2026-03-25
+25,Water pipeline burst has flooded the road and houses This is an emergency situation.,Water,critical,Nashik,Maharashtra,In Progress,Synthetic311India,2026-03-26
+26,Sewage mixed water is entering homes and people may fall sick Immediate action is required.,Water,critical,Nagpur,Maharashtra,In Progress,Synthetic311India,2026-03-27
+27,Major pipeline break near school needs urgent repair immediately This is an emergency situation.,Water,critical,Pune,Maharashtra,Resolved,Synthetic311India,2026-03-28
+28,There is complete water outage in the hospital area Immediate action is required.,Water,critical,Nagpur,Maharashtra,In Progress,Synthetic311India,2026-03-01
+29,Contaminated water supply is causing a health emergency in the locality Immediate action is required.,Water,critical,Nagpur,Maharashtra,Resolved,Synthetic311India,2026-03-02
+30,Water pipeline burst has flooded the road and houses Public safety is at risk.,Water,critical,Nashik,Maharashtra,Resolved,Synthetic311India,2026-03-03
+31,Sewage mixed water is entering homes and people may fall sick This is an emergency situation.,Water,critical,Mumbai,Maharashtra,In Progress,Synthetic311India,2026-03-04
+32,Major pipeline break near school needs urgent repair immediately Public safety is at risk.,Water,critical,Mumbai,Maharashtra,Escalated,Synthetic311India,2026-03-05
+33,Streetlights on our road were repaired quickly Thanks for the quick action.,Electricity,positive,Nagpur,Maharashtra,Resolved,Synthetic311India,2026-03-06
+34,Transformer issue was resolved and power is stable now Please continue this service.,Electricity,positive,Aurangabad,Maharashtra,In Progress,Synthetic311India,2026-03-07
+35,The new streetlight installation in our lane is working well Please continue this service.,Electricity,positive,Nagpur,Maharashtra,Open,Synthetic311India,2026-03-08
+36,Power supply has been regular since the maintenance work Please continue this service.,Electricity,positive,Pune,Maharashtra,In Progress,Synthetic311India,2026-03-09
+37,Electricity complaint was handled promptly by the department Thanks for the quick action.,Electricity,positive,Nagpur,Maharashtra,Open,Synthetic311India,2026-03-10
+38,Streetlights on our road were repaired quickly Residents are satisfied.,Electricity,positive,Nagpur,Maharashtra,Resolved,Synthetic311India,2026-03-11
+39,Transformer issue was resolved and power is stable now Thanks for the quick action.,Electricity,positive,Aurangabad,Maharashtra,Open,Synthetic311India,2026-03-12
+40,The new streetlight installation in our lane is working well Thanks for the quick action.,Electricity,positive,Pune,Maharashtra,Escalated,Synthetic311India,2026-03-13
+41,Please share the schedule for maintenance shutdown in our area Kindly update the status.,Electricity,neutral,Aurangabad,Maharashtra,Escalated,Synthetic311India,2026-03-14
+42,Need status update on meter replacement request Kindly update the status.,Electricity,neutral,Nagpur,Maharashtra,Resolved,Synthetic311India,2026-03-15
+43,We want information about the streetlight installation timeline Need clarification from the department.,Electricity,neutral,Pune,Maharashtra,Escalated,Synthetic311India,2026-03-16
+44,Please inspect fluctuating voltage in our apartment block Need clarification from the department.,Electricity,neutral,Thane,Maharashtra,Open,Synthetic311India,2026-03-17
+45,Requesting a check of the electrical pole near our lane Need clarification from the department.,Electricity,neutral,Aurangabad,Maharashtra,In Progress,Synthetic311India,2026-03-18
+46,Please share the schedule for maintenance shutdown in our area Please review this request.,Electricity,neutral,Thane,Maharashtra,In Progress,Synthetic311India,2026-03-19
+47,Need status update on meter replacement request Need clarification from the department.,Electricity,neutral,Pune,Maharashtra,Escalated,Synthetic311India,2026-03-20
+48,We want information about the streetlight installation timeline Kindly update the status.,Electricity,neutral,Nagpur,Maharashtra,Open,Synthetic311India,2026-03-21
+49,Frequent power cuts are affecting students and shops here This issue is affecting daily life.,Electricity,negative,Aurangabad,Maharashtra,In Progress,Synthetic311India,2026-03-22
+50,Streetlights are not working on the main road since last week Please resolve this soon.,Electricity,negative,Pune,Maharashtra,Open,Synthetic311India,2026-03-23
+51,Voltage fluctuation is damaging appliances in many houses Many residents are complaining about this.,Electricity,negative,Pune,Maharashtra,Resolved,Synthetic311India,2026-03-24
+52,Power outage keeps happening every evening in our colony Many residents are complaining about this.,Electricity,negative,Pune,Maharashtra,In Progress,Synthetic311India,2026-03-25
+53,The transformer is making noise and electricity supply is unstable Many residents are complaining about this.,Electricity,negative,Thane,Maharashtra,Resolved,Synthetic311India,2026-03-26
+54,Frequent power cuts are affecting students and shops here This issue is affecting daily life.,Electricity,negative,Thane,Maharashtra,Resolved,Synthetic311India,2026-03-27
+55,Streetlights are not working on the main road since last week Many residents are complaining about this.,Electricity,negative,Thane,Maharashtra,In Progress,Synthetic311India,2026-03-28
+56,Voltage fluctuation is damaging appliances in many houses This issue is affecting daily life.,Electricity,negative,Aurangabad,Maharashtra,Escalated,Synthetic311India,2026-03-01
+57,A live wire is hanging near the school gate and it is unsafe Public safety is at risk.,Electricity,critical,Nagpur,Maharashtra,Resolved,Synthetic311India,2026-03-02
+58,Transformer blast caused sparks and smoke in the neighborhood Immediate action is required.,Electricity,critical,Pune,Maharashtra,In Progress,Synthetic311India,2026-03-03
+59,Electric pole has fallen on the road after rain This is an emergency situation.,Electricity,critical,Pune,Maharashtra,Open,Synthetic311India,2026-03-04
+60,There is a fire risk due to exposed electric cable near market Public safety is at risk.,Electricity,critical,Thane,Maharashtra,In Progress,Synthetic311India,2026-03-05
+61,Complete blackout in hospital lane needs emergency restoration Immediate action is required.,Electricity,critical,Pune,Maharashtra,Open,Synthetic311India,2026-03-06
+62,A live wire is hanging near the school gate and it is unsafe Immediate action is required.,Electricity,critical,Thane,Maharashtra,Open,Synthetic311India,2026-03-07
+63,Transformer blast caused sparks and smoke in the neighborhood Immediate action is required.,Electricity,critical,Aurangabad,Maharashtra,In Progress,Synthetic311India,2026-03-08
+64,Electric pole has fallen on the road after rain Public safety is at risk.,Electricity,critical,Aurangabad,Maharashtra,Resolved,Synthetic311India,2026-03-09
+65,Pothole repair was completed properly on our street Thanks for the quick action.,Roads,positive,Kolhapur,Maharashtra,In Progress,Synthetic311India,2026-03-10
+66,The new road patchwork near the market is good Please continue this service.,Roads,positive,Mumbai,Maharashtra,Resolved,Synthetic311India,2026-03-11
+67,Speed breaker installation has improved safety in our area Please continue this service.,Roads,positive,Mumbai,Maharashtra,Open,Synthetic311India,2026-03-12
+68,Road resurfacing was completed before the monsoon Thanks for the quick action.,Roads,positive,Pune,Maharashtra,Resolved,Synthetic311India,2026-03-13
+69,Broken divider repair was handled well by the department Residents are satisfied.,Roads,positive,Nashik,Maharashtra,Resolved,Synthetic311India,2026-03-14
+70,Pothole repair was completed properly on our street Thanks for the quick action.,Roads,positive,Mumbai,Maharashtra,Open,Synthetic311India,2026-03-15
+71,The new road patchwork near the market is good Please continue this service.,Roads,positive,Pune,Maharashtra,Resolved,Synthetic311India,2026-03-16
+72,Speed breaker installation has improved safety in our area Please continue this service.,Roads,positive,Nashik,Maharashtra,In Progress,Synthetic311India,2026-03-17
+73,Please provide update on pending road widening work Kindly update the status.,Roads,neutral,Kolhapur,Maharashtra,Resolved,Synthetic311India,2026-03-18
+74,Need expected completion date for road repair in this ward Please review this request.,Roads,neutral,Kolhapur,Maharashtra,In Progress,Synthetic311India,2026-03-19
+75,Request inspection of cracked footpath near bus stand Please review this request.,Roads,neutral,Nashik,Maharashtra,In Progress,Synthetic311India,2026-03-20
+76,Please verify road marking work near the school Please review this request.,Roads,neutral,Pune,Maharashtra,Open,Synthetic311India,2026-03-21
+77,Information needed about planned resurfacing on this road Need clarification from the department.,Roads,neutral,Pune,Maharashtra,Open,Synthetic311India,2026-03-22
+78,Please provide update on pending road widening work Kindly update the status.,Roads,neutral,Pune,Maharashtra,In Progress,Synthetic311India,2026-03-23
+79,Need expected completion date for road repair in this ward Please review this request.,Roads,neutral,Mumbai,Maharashtra,Resolved,Synthetic311India,2026-03-24
+80,Request inspection of cracked footpath near bus stand Please review this request.,Roads,neutral,Kolhapur,Maharashtra,Open,Synthetic311India,2026-03-25
+81,Large potholes on the main road are causing traffic problems This issue is affecting daily life.,Roads,negative,Kolhapur,Maharashtra,Open,Synthetic311India,2026-03-26
+82,The road repair work has stopped and dust is spreading everywhere This issue is affecting daily life.,Roads,negative,Mumbai,Maharashtra,Resolved,Synthetic311India,2026-03-27
+83,Broken footpath is making it hard for pedestrians to walk This issue is affecting daily life.,Roads,negative,Nashik,Maharashtra,Resolved,Synthetic311India,2026-03-28
+84,Rainwater collects in potholes and the road condition is poor Please resolve this soon.,Roads,negative,Kolhapur,Maharashtra,Escalated,Synthetic311India,2026-03-01
+85,Uneven road surface is causing inconvenience to commuters Please resolve this soon.,Roads,negative,Kolhapur,Maharashtra,Open,Synthetic311India,2026-03-02
+86,Large potholes on the main road are causing traffic problems Please resolve this soon.,Roads,negative,Nashik,Maharashtra,Open,Synthetic311India,2026-03-03
+87,The road repair work has stopped and dust is spreading everywhere Many residents are complaining about this.,Roads,negative,Mumbai,Maharashtra,In Progress,Synthetic311India,2026-03-04
+88,Broken footpath is making it hard for pedestrians to walk Many residents are complaining about this.,Roads,negative,Pune,Maharashtra,Open,Synthetic311India,2026-03-05
+89,Deep potholes are causing bike accidents near the flyover Immediate action is required.,Roads,critical,Kolhapur,Maharashtra,Open,Synthetic311India,2026-03-06
+90,Collapsed road section near bridge is extremely dangerous This is an emergency situation.,Roads,critical,Kolhapur,Maharashtra,Open,Synthetic311India,2026-03-07
+91,Open manhole on the road can cause a fatal accident Public safety is at risk.,Roads,critical,Kolhapur,Maharashtra,Open,Synthetic311India,2026-03-08
+92,Road cave-in near the school requires immediate barricading This is an emergency situation.,Roads,critical,Pune,Maharashtra,Escalated,Synthetic311India,2026-03-09
+93,Severely damaged road is blocking ambulance movement Immediate action is required.,Roads,critical,Nashik,Maharashtra,Escalated,Synthetic311India,2026-03-10
+94,Deep potholes are causing bike accidents near the flyover This is an emergency situation.,Roads,critical,Kolhapur,Maharashtra,Resolved,Synthetic311India,2026-03-11
+95,Collapsed road section near bridge is extremely dangerous Public safety is at risk.,Roads,critical,Kolhapur,Maharashtra,Escalated,Synthetic311India,2026-03-12
+96,Open manhole on the road can cause a fatal accident This is an emergency situation.,Roads,critical,Mumbai,Maharashtra,Open,Synthetic311India,2026-03-13
+97,Garbage collection has improved in our lane this week Residents are satisfied.,Sanitation,positive,Pune,Maharashtra,Open,Synthetic311India,2026-03-14
+98,Drain cleaning was completed on time in our area Thanks for the quick action.,Sanitation,positive,Pune,Maharashtra,In Progress,Synthetic311India,2026-03-15
+99,Community toilet cleaning is being done regularly now Please continue this service.,Sanitation,positive,Mumbai,Maharashtra,Escalated,Synthetic311India,2026-03-16
+100,Sanitation staff responded quickly to our previous complaint Please continue this service.,Sanitation,positive,Pune,Maharashtra,Escalated,Synthetic311India,2026-03-17
+101,Waste collection vehicle is arriving on schedule now Please continue this service.,Sanitation,positive,Mumbai,Maharashtra,Resolved,Synthetic311India,2026-03-18
+102,Garbage collection has improved in our lane this week Thanks for the quick action.,Sanitation,positive,Mumbai,Maharashtra,Open,Synthetic311India,2026-03-19
+103,Drain cleaning was completed on time in our area Thanks for the quick action.,Sanitation,positive,Mumbai,Maharashtra,Open,Synthetic311India,2026-03-20
+104,Community toilet cleaning is being done regularly now Residents are satisfied.,Sanitation,positive,Solapur,Maharashtra,Open,Synthetic311India,2026-03-21
+105,Please share the garbage pickup timing for this locality Need clarification from the department.,Sanitation,neutral,Pune,Maharashtra,In Progress,Synthetic311India,2026-03-22
+106,Need update on installation of a new dustbin near the park Please review this request.,Sanitation,neutral,Mumbai,Maharashtra,In Progress,Synthetic311India,2026-03-23
+107,Request inspection of the drain behind our society Kindly update the status.,Sanitation,neutral,Mumbai,Maharashtra,Escalated,Synthetic311India,2026-03-24
+108,Please verify the cleaning schedule for public toilet block Please review this request.,Sanitation,neutral,Nagpur,Maharashtra,Open,Synthetic311India,2026-03-25
+109,Information needed on waste segregation support in this ward Need clarification from the department.,Sanitation,neutral,Pune,Maharashtra,Resolved,Synthetic311India,2026-03-26
+110,Please share the garbage pickup timing for this locality Kindly update the status.,Sanitation,neutral,Mumbai,Maharashtra,Open,Synthetic311India,2026-03-27
+111,Need update on installation of a new dustbin near the park Kindly update the status.,Sanitation,neutral,Mumbai,Maharashtra,Escalated,Synthetic311India,2026-03-28
+112,Request inspection of the drain behind our society Need clarification from the department.,Sanitation,neutral,Solapur,Maharashtra,Resolved,Synthetic311India,2026-03-01
+113,Garbage has not been collected from our lane for five days Many residents are complaining about this.,Sanitation,negative,Nagpur,Maharashtra,Open,Synthetic311India,2026-03-02
+114,Overflowing bins are causing foul smell near the market Please resolve this soon.,Sanitation,negative,Pune,Maharashtra,In Progress,Synthetic311India,2026-03-03
+115,The drain is clogged and dirty water is stagnating This issue is affecting daily life.,Sanitation,negative,Pune,Maharashtra,In Progress,Synthetic311India,2026-03-04
+116,Public toilet maintenance is poor and the area is unhygienic Please resolve this soon.,Sanitation,negative,Nagpur,Maharashtra,Open,Synthetic311India,2026-03-05
+117,Waste is lying near the bus stop and nobody is clearing it This issue is affecting daily life.,Sanitation,negative,Mumbai,Maharashtra,Open,Synthetic311India,2026-03-06
+118,Garbage has not been collected from our lane for five days Please resolve this soon.,Sanitation,negative,Mumbai,Maharashtra,In Progress,Synthetic311India,2026-03-07
+119,Overflowing bins are causing foul smell near the market This issue is affecting daily life.,Sanitation,negative,Pune,Maharashtra,Resolved,Synthetic311India,2026-03-08
+120,The drain is clogged and dirty water is stagnating Please resolve this soon.,Sanitation,negative,Solapur,Maharashtra,In Progress,Synthetic311India,2026-03-09
+121,Dead animal on the road is causing severe smell and health risk This is an emergency situation.,Sanitation,critical,Solapur,Maharashtra,Open,Synthetic311India,2026-03-10
+122,Sewage overflow is entering homes and needs urgent cleaning Public safety is at risk.,Sanitation,critical,Solapur,Maharashtra,Escalated,Synthetic311India,2026-03-11
+123,Blocked drain is flooding the entire lane with dirty water Public safety is at risk.,Sanitation,critical,Nagpur,Maharashtra,In Progress,Synthetic311India,2026-03-12
+124,Garbage fire near residential area is creating toxic smoke Immediate action is required.,Sanitation,critical,Mumbai,Maharashtra,Open,Synthetic311India,2026-03-13
+125,Open sewage beside school is a serious public health hazard Immediate action is required.,Sanitation,critical,Nagpur,Maharashtra,Resolved,Synthetic311India,2026-03-14
+126,Dead animal on the road is causing severe smell and health risk Immediate action is required.,Sanitation,critical,Solapur,Maharashtra,Resolved,Synthetic311India,2026-03-15
+127,Sewage overflow is entering homes and needs urgent cleaning This is an emergency situation.,Sanitation,critical,Mumbai,Maharashtra,In Progress,Synthetic311India,2026-03-16
+128,Blocked drain is flooding the entire lane with dirty water Immediate action is required.,Sanitation,critical,Solapur,Maharashtra,In Progress,Synthetic311India,2026-03-17
+129,Bus frequency has improved on our route this week Residents are satisfied.,Transport,positive,Nagpur,Maharashtra,Escalated,Synthetic311India,2026-03-18
+130,The bus stop shelter was repaired properly Residents are satisfied.,Transport,positive,Pune,Maharashtra,Escalated,Synthetic311India,2026-03-19
+131,Metro station escalator is functioning well again Thanks for the quick action.,Transport,positive,Nagpur,Maharashtra,Escalated,Synthetic311India,2026-03-20
+132,Traffic signal timing has improved vehicle flow at the junction Please continue this service.,Transport,positive,Pune,Maharashtra,Escalated,Synthetic311India,2026-03-21
+133,Public transport service was managed efficiently during peak hours Thanks for the quick action.,Transport,positive,Mumbai,Maharashtra,Escalated,Synthetic311India,2026-03-22
+134,Bus frequency has improved on our route this week Please continue this service.,Transport,positive,Pune,Maharashtra,Resolved,Synthetic311India,2026-03-23
+135,The bus stop shelter was repaired properly Thanks for the quick action.,Transport,positive,Navi Mumbai,Maharashtra,Escalated,Synthetic311India,2026-03-24
+136,Metro station escalator is functioning well again Thanks for the quick action.,Transport,positive,Nagpur,Maharashtra,Open,Synthetic311India,2026-03-25
+137,Please provide route map update for new bus service Need clarification from the department.,Transport,neutral,Nagpur,Maharashtra,In Progress,Synthetic311India,2026-03-26
+138,Need information on expected repair date of bus display board Kindly update the status.,Transport,neutral,Navi Mumbai,Maharashtra,Resolved,Synthetic311India,2026-03-27
+139,Request inspection of damaged bench at the bus stop Need clarification from the department.,Transport,neutral,Pune,Maharashtra,In Progress,Synthetic311India,2026-03-28
+140,Please share status of pending traffic signal calibration Please review this request.,Transport,neutral,Navi Mumbai,Maharashtra,Open,Synthetic311India,2026-03-01
+141,Need clarification on temporary route diversion notice Need clarification from the department.,Transport,neutral,Navi Mumbai,Maharashtra,Escalated,Synthetic311India,2026-03-02
+142,Please provide route map update for new bus service Need clarification from the department.,Transport,neutral,Pune,Maharashtra,Escalated,Synthetic311India,2026-03-03
+143,Need information on expected repair date of bus display board Need clarification from the department.,Transport,neutral,Navi Mumbai,Maharashtra,Resolved,Synthetic311India,2026-03-04
+144,Request inspection of damaged bench at the bus stop Please review this request.,Transport,neutral,Navi Mumbai,Maharashtra,Escalated,Synthetic311India,2026-03-05
+145,Buses are arriving very late every morning on this route Please resolve this soon.,Transport,negative,Mumbai,Maharashtra,Resolved,Synthetic311India,2026-03-06
+146,Traffic signal is not working properly at the main junction Many residents are complaining about this.,Transport,negative,Nagpur,Maharashtra,In Progress,Synthetic311India,2026-03-07
+147,Bus stop shelter is damaged and passengers are struggling This issue is affecting daily life.,Transport,negative,Navi Mumbai,Maharashtra,Open,Synthetic311India,2026-03-08
+148,Auto stand management is poor and commuters face delays This issue is affecting daily life.,Transport,negative,Navi Mumbai,Maharashtra,In Progress,Synthetic311India,2026-03-09
+149,Metro entry gate queue is unorganized and slow Many residents are complaining about this.,Transport,negative,Nagpur,Maharashtra,Escalated,Synthetic311India,2026-03-10
+150,Buses are arriving very late every morning on this route This issue is affecting daily life.,Transport,negative,Nagpur,Maharashtra,Resolved,Synthetic311India,2026-03-11
+151,Traffic signal is not working properly at the main junction Many residents are complaining about this.,Transport,negative,Mumbai,Maharashtra,Resolved,Synthetic311India,2026-03-12
+152,Bus stop shelter is damaged and passengers are struggling Many residents are complaining about this.,Transport,negative,Mumbai,Maharashtra,Open,Synthetic311India,2026-03-13
+153,Broken bus stop structure may collapse on passengers Public safety is at risk.,Transport,critical,Navi Mumbai,Maharashtra,Escalated,Synthetic311India,2026-03-14
+154,Traffic signal failure is causing accidents at the crossing Immediate action is required.,Transport,critical,Pune,Maharashtra,Escalated,Synthetic311India,2026-03-15
+155,Damaged barricades near metro work site are unsafe Immediate action is required.,Transport,critical,Mumbai,Maharashtra,In Progress,Synthetic311India,2026-03-16
+156,Bus driver reported brake issue and passengers felt unsafe Immediate action is required.,Transport,critical,Pune,Maharashtra,In Progress,Synthetic311India,2026-03-17
+157,Major traffic jam is blocking emergency vehicles on the road Public safety is at risk.,Transport,critical,Nagpur,Maharashtra,Open,Synthetic311India,2026-03-18
+158,Broken bus stop structure may collapse on passengers This is an emergency situation.,Transport,critical,Nagpur,Maharashtra,In Progress,Synthetic311India,2026-03-19
+159,Traffic signal failure is causing accidents at the crossing This is an emergency situation.,Transport,critical,Nagpur,Maharashtra,Resolved,Synthetic311India,2026-03-20
+160,Damaged barricades near metro work site are unsafe Immediate action is required.,Transport,critical,Mumbai,Maharashtra,Open,Synthetic311India,2026-03-21
+161,Government clinic staff handled the vaccination drive well Residents are satisfied.,Health,positive,Pune,Maharashtra,In Progress,Synthetic311India,2026-03-22
+162,Fogging operation in our ward was completed properly Thanks for the quick action.,Health,positive,Nagpur,Maharashtra,Resolved,Synthetic311India,2026-03-23
+163,Primary health center service has improved this month Thanks for the quick action.,Health,positive,Pune,Maharashtra,In Progress,Synthetic311India,2026-03-24
+164,The ambulance response for our locality was timely Residents are satisfied.,Health,positive,Pune,Maharashtra,In Progress,Synthetic311India,2026-03-25
+165,Health inspection team visited and acted quickly Thanks for the quick action.,Health,positive,Nashik,Maharashtra,Escalated,Synthetic311India,2026-03-26
+166,Government clinic staff handled the vaccination drive well Thanks for the quick action.,Health,positive,Nashik,Maharashtra,Resolved,Synthetic311India,2026-03-27
+167,Fogging operation in our ward was completed properly Please continue this service.,Health,positive,Nashik,Maharashtra,Resolved,Synthetic311India,2026-03-28
+168,Primary health center service has improved this month Residents are satisfied.,Health,positive,Nashik,Maharashtra,In Progress,Synthetic311India,2026-03-01
+169,Please provide update on the health camp schedule in our area Need clarification from the department.,Health,neutral,Mumbai,Maharashtra,Resolved,Synthetic311India,2026-03-02
+170,Need information on medicine availability at the clinic Please review this request.,Health,neutral,Nagpur,Maharashtra,Resolved,Synthetic311India,2026-03-03
+171,Request inspection of stagnant water near our building Need clarification from the department.,Health,neutral,Pune,Maharashtra,Escalated,Synthetic311India,2026-03-04
+172,Please confirm the vaccination timing at the public health center Please review this request.,Health,neutral,Nagpur,Maharashtra,Escalated,Synthetic311India,2026-03-05
+173,Need status of complaint about stray dog sterilization drive Need clarification from the department.,Health,neutral,Mumbai,Maharashtra,Open,Synthetic311India,2026-03-06
+174,Please provide update on the health camp schedule in our area Kindly update the status.,Health,neutral,Nagpur,Maharashtra,In Progress,Synthetic311India,2026-03-07
+175,Need information on medicine availability at the clinic Need clarification from the department.,Health,neutral,Nashik,Maharashtra,In Progress,Synthetic311India,2026-03-08
+176,Request inspection of stagnant water near our building Kindly update the status.,Health,neutral,Nagpur,Maharashtra,Resolved,Synthetic311India,2026-03-09
+177,There are many stray dogs near the primary school This issue is affecting daily life.,Health,negative,Nashik,Maharashtra,Resolved,Synthetic311India,2026-03-10
+178,Mosquito breeding in stagnant water is increasing near houses Please resolve this soon.,Health,negative,Nashik,Maharashtra,In Progress,Synthetic311India,2026-03-11
+179,The local clinic is overcrowded and patients wait too long This issue is affecting daily life.,Health,negative,Nashik,Maharashtra,Open,Synthetic311India,2026-03-12
+180,Bad smell from waste is causing health discomfort in the area This issue is affecting daily life.,Health,negative,Nashik,Maharashtra,Open,Synthetic311India,2026-03-13
+181,Public health center lacks basic cleanliness and maintenance This issue is affecting daily life.,Health,negative,Mumbai,Maharashtra,Resolved,Synthetic311India,2026-03-14
+182,There are many stray dogs near the primary school Many residents are complaining about this.,Health,negative,Nashik,Maharashtra,In Progress,Synthetic311India,2026-03-15
+183,Mosquito breeding in stagnant water is increasing near houses Please resolve this soon.,Health,negative,Nashik,Maharashtra,Escalated,Synthetic311India,2026-03-16
+184,The local clinic is overcrowded and patients wait too long This issue is affecting daily life.,Health,negative,Nashik,Maharashtra,Open,Synthetic311India,2026-03-17
+185,Mosquito breeding has led to suspected dengue cases in the colony This is an emergency situation.,Health,critical,Nashik,Maharashtra,Resolved,Synthetic311India,2026-03-18
+186,Stagnant sewage water near homes is causing a health emergency This is an emergency situation.,Health,critical,Nagpur,Maharashtra,In Progress,Synthetic311India,2026-03-19
+187,Aggressive stray dogs injured a child near the school This is an emergency situation.,Health,critical,Pune,Maharashtra,Open,Synthetic311India,2026-03-20
+188,Emergency ambulance access is blocked and patient movement is affected Public safety is at risk.,Health,critical,Pune,Maharashtra,Resolved,Synthetic311India,2026-03-21
+189,Contaminated surroundings near clinic are risking infection spread This is an emergency situation.,Health,critical,Nagpur,Maharashtra,In Progress,Synthetic311India,2026-03-22
+190,Mosquito breeding has led to suspected dengue cases in the colony This is an emergency situation.,Health,critical,Pune,Maharashtra,Resolved,Synthetic311India,2026-03-23
+191,Stagnant sewage water near homes is causing a health emergency Immediate action is required.,Health,critical,Mumbai,Maharashtra,Resolved,Synthetic311India,2026-03-24
+192,Aggressive stray dogs injured a child near the school This is an emergency situation.,Health,critical,Mumbai,Maharashtra,Resolved,Synthetic311India,2026-03-25
+193,Intermittent water supply is affecting several households in our area.,Water,negative,Nagpur,Maharashtra,Resolved,Synthetic311India,2026-03-26
+194,Exposed electric junction box near the market is dangerous for children.,Electricity,critical,Aurangabad,Maharashtra,Open,Synthetic311India,2026-03-27
+195,Road patchwork has deteriorated and vehicles are skidding during rain.,Roads,negative,Mumbai,Maharashtra,Open,Synthetic311India,2026-03-28
+196,Overflowing sewage chamber is spreading dirty water across the lane.,Sanitation,critical,Pune,Maharashtra,Escalated,Synthetic311India,2026-03-01
+197,Passengers are waiting too long because buses skip the stop frequently.,Transport,negative,Mumbai,Maharashtra,Open,Synthetic311India,2026-03-02
+198,Uncontrolled mosquito breeding near the nullah is causing serious health risk.,Health,critical,Pune,Maharashtra,Open,Synthetic311India,2026-03-03
+199,Water tanker support was arranged on time and helped residents.,Water,positive,Mumbai,Maharashtra,In Progress,Synthetic311India,2026-03-04
+200,Roadside barricading and repairs were completed efficiently this week.,Roads,positive,Pune,Maharashtra,In Progress,Synthetic311India,2026-03-05

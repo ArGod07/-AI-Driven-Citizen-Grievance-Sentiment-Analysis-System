@@ -1,0 +1,5 @@
+services:
+  - type: web
+    name: citizen-grievance-ai
+    env: docker
+    plan: free
